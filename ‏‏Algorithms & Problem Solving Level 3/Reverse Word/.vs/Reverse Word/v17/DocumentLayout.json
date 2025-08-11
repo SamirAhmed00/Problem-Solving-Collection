@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Reverse Word\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E717A70-D533-4E38-B84D-75C8828FEDBA}|Reverse Word.vcxproj|D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Reverse Word\\Reverse Word.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9E717A70-D533-4E38-B84D-75C8828FEDBA}|Reverse Word.vcxproj|solutionrelative:Reverse Word.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Reverse Word.cpp",
+              "DocumentMoniker": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Reverse Word\\Reverse Word.cpp",
+              "RelativeDocumentMoniker": "Reverse Word.cpp",
+              "ToolTip": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Reverse Word\\Reverse Word.cpp",
+              "RelativeToolTip": "Reverse Word.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-11T07:53:43.316Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

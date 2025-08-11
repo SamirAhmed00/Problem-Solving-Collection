@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Multiply Two Matrices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B56FB9AA-538D-42B8-9EFB-17EA4D38245A}|Multiply Two Matrices.vcxproj|D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Multiply Two Matrices\\Multiply Two Matrices.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B56FB9AA-538D-42B8-9EFB-17EA4D38245A}|Multiply Two Matrices.vcxproj|solutionrelative:Multiply Two Matrices.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Multiply Two Matrices.cpp",
+              "DocumentMoniker": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Multiply Two Matrices\\Multiply Two Matrices.cpp",
+              "RelativeDocumentMoniker": "Multiply Two Matrices.cpp",
+              "ToolTip": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Multiply Two Matrices\\Multiply Two Matrices.cpp",
+              "RelativeToolTip": "Multiply Two Matrices.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-11T07:37:29.925Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

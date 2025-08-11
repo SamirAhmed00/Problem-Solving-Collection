@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Is Palindrome Matrix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0C327A3-1316-4542-8335-E1A675F8C393}|Is Palindrome Matrix.vcxproj|D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Is Palindrome Matrix\\Is Palindrome Matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C0C327A3-1316-4542-8335-E1A675F8C393}|Is Palindrome Matrix.vcxproj|solutionrelative:Is Palindrome Matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Is Palindrome Matrix.cpp",
+              "DocumentMoniker": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Is Palindrome Matrix\\Is Palindrome Matrix.cpp",
+              "RelativeDocumentMoniker": "Is Palindrome Matrix.cpp",
+              "ToolTip": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Is Palindrome Matrix\\Is Palindrome Matrix.cpp",
+              "RelativeToolTip": "Is Palindrome Matrix.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-11T07:43:48.12Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

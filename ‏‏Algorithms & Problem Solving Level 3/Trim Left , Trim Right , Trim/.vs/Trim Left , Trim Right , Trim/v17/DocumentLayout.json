@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Trim Left , Trim Right , Trim\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBF9D123-2F02-492B-82EA-1B7B1A58C7B6}|Trim Left , Trim Right , Trim.vcxproj|D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Trim Left , Trim Right , Trim\\Trim Left , Trim Right , Trim.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CBF9D123-2F02-492B-82EA-1B7B1A58C7B6}|Trim Left , Trim Right , Trim.vcxproj|solutionrelative:Trim Left , Trim Right , Trim.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Trim Left , Trim Right , Trim.cpp",
+              "DocumentMoniker": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Trim Left , Trim Right , Trim\\Trim Left , Trim Right , Trim.cpp",
+              "RelativeDocumentMoniker": "Trim Left , Trim Right , Trim.cpp",
+              "ToolTip": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Trim Left , Trim Right , Trim\\Trim Left , Trim Right , Trim.cpp",
+              "RelativeToolTip": "Trim Left , Trim Right , Trim.cpp",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-11T07:52:36.864Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

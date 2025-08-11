@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Convert Line Data To Record\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93B5E171-4629-49BB-944F-90C915270055}|Convert Line Data To Record.vcxproj|D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Convert Line Data To Record\\Convert Line Data To Record.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{93B5E171-4629-49BB-944F-90C915270055}|Convert Line Data To Record.vcxproj|solutionrelative:Convert Line Data To Record.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Convert Line Data To Record.cpp",
+              "DocumentMoniker": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Convert Line Data To Record\\Convert Line Data To Record.cpp",
+              "RelativeDocumentMoniker": "Convert Line Data To Record.cpp",
+              "ToolTip": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Convert Line Data To Record\\Convert Line Data To Record.cpp",
+              "RelativeToolTip": "Convert Line Data To Record.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-11T07:56:43.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

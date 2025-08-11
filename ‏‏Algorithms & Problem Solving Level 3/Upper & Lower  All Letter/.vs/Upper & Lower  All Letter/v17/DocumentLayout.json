@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Upper \u0026 Lower  All Letter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5DEECDE-73D1-44D7-B998-A9BB80712E01}|Upper \u0026 Lower  All Letter.vcxproj|D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Upper \u0026 Lower  All Letter\\Upper \u0026 Lower  All Letter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E5DEECDE-73D1-44D7-B998-A9BB80712E01}|Upper \u0026 Lower  All Letter.vcxproj|solutionrelative:Upper \u0026 Lower  All Letter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Upper \u0026 Lower  All Letter.cpp",
+              "DocumentMoniker": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Upper \u0026 Lower  All Letter\\Upper \u0026 Lower  All Letter.cpp",
+              "RelativeDocumentMoniker": "Upper \u0026 Lower  All Letter.cpp",
+              "ToolTip": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Upper \u0026 Lower  All Letter\\Upper \u0026 Lower  All Letter.cpp",
+              "RelativeToolTip": "Upper \u0026 Lower  All Letter.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-11T07:46:08.154Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

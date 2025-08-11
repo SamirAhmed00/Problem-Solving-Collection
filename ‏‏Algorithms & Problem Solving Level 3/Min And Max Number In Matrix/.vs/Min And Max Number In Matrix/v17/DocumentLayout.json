@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Min And Max Number In Matrix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6BBF30D-94CF-4810-BC56-D9F8EFB2AE8B}|Min And Max Number In Matrix.vcxproj|D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Min And Max Number In Matrix\\Min And Max Number In Matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F6BBF30D-94CF-4810-BC56-D9F8EFB2AE8B}|Min And Max Number In Matrix.vcxproj|solutionrelative:Min And Max Number In Matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Min And Max Number In Matrix.cpp",
+              "DocumentMoniker": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Min And Max Number In Matrix\\Min And Max Number In Matrix.cpp",
+              "RelativeDocumentMoniker": "Min And Max Number In Matrix.cpp",
+              "ToolTip": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Min And Max Number In Matrix\\Min And Max Number In Matrix.cpp",
+              "RelativeToolTip": "Min And Max Number In Matrix.cpp",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAADIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-11T07:43:21.395Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

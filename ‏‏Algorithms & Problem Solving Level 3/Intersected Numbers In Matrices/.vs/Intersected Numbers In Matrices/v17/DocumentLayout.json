@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Intersected Numbers In Matrices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{78C9A7FA-1851-4859-9C9F-D55A0EEEA4C3}|Intersected Numbers In Matrices.vcxproj|D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Intersected Numbers In Matrices\\Intersected Numbers In Matrices.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{78C9A7FA-1851-4859-9C9F-D55A0EEEA4C3}|Intersected Numbers In Matrices.vcxproj|solutionrelative:Intersected Numbers In Matrices.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Intersected Numbers In Matrices.cpp",
+              "DocumentMoniker": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Intersected Numbers In Matrices\\Intersected Numbers In Matrices.cpp",
+              "RelativeDocumentMoniker": "Intersected Numbers In Matrices.cpp",
+              "ToolTip": "D:\\GitHub Repos\\For Linkedin\\Algorithms \u0026 Problem Solving Level 3\\Intersected Numbers In Matrices\\Intersected Numbers In Matrices.cpp",
+              "RelativeToolTip": "Intersected Numbers In Matrices.cpp",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-11T07:42:56.888Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
